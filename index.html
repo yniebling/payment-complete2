@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>決済完了</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #fff;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Noto Sans JP', sans-serif;
+    color: #1a1a1a;
+  }
+
+  .wrap {
+    text-align: center;
+    padding: 48px 32px;
+    max-width: 480px;
+    width: 100%;
+  }
+
+  .icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: #f0faf5;
+    border: 2px solid #34d399;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 28px;
+  }
+
+  .icon svg {
+    width: 28px;
+    height: 28px;
+    stroke: #34d399;
+    stroke-width: 2.5;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 55;
+    stroke-dashoffset: 55;
+    animation: draw 0.5s ease 0.3s forwards;
+  }
+
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+
+  h1 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    margin-bottom: 32px;
+  }
+
+  .divider {
+    width: 40px;
+    height: 1px;
+    background: #e0e0e0;
+    margin: 0 auto 28px;
+  }
+
+  .note {
+    font-size: 12px;
+    color: #aaa;
+    letter-spacing: 0.03em;
+    line-height: 1.8;
+    margin-bottom: 28px;
+    padding: 14px 18px;
+    border: 1px dashed #e0e0e0;
+    border-radius: 6px;
+  }
+
+  .contact {
+    font-size: 13px;
+    color: #888;
+    letter-spacing: 0.04em;
+    line-height: 2;
+  }
+
+  .contact a {
+    color: #555;
+    text-decoration: none;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 1px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="icon">
+    <svg viewBox="0 0 28 28">
+      <polyline points="5,15 11,22 23,8"/>
+    </svg>
+  </div>
+
+  <h1>決済が完了しました</h1>
+
+  <div class="divider"></div>
+
+  <p class="note">
+    任意のURLをこのように、<br>決済完了後の遷移先画面としてご設定いただけます。
+  </p>
+
+  <p class="contact">
+    お問合せ先はこちら：<a href="mailto:test@test.com">test@test.com</a>
+  </p>
+
+</div>
+</body>
+</html>
